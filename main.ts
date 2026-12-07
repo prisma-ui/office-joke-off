@@ -3,15 +3,15 @@
 //
 // The judge weighs, in order: plainly about office life, a genuine
 // laugh from a surprising turn, originality, clarity on one read, and
-// tightness. The printer is the office's most reliable traitor: the
-// setup is a universal truth (it only jams when it matters), and the
-// turn is the narrator fighting back with a daily resignation letter
-// as a test — a payoff nobody sees coming, in one breath.
+// tightness. No thermostat, no printer: the open-door policy is a
+// familiar management phrase, and the turn is that the door is only
+// ever open when the manager is out — the policy exists exactly when
+// it cannot be used.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "The office printer only jams on documents that matter, so I've started printing my resignation letter every morning just to test it.";
+  "My manager calls it an open-door policy, but the door is only ever open when he's out of the office.";
 
 const outputDir = process.argv[3] ?? "/output";
 

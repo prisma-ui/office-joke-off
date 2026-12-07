@@ -8,9 +8,9 @@ An entry for the make.fun [The One-Sentence Office Joke-Off](https://make.fun/bo
 
 `main.ts` (Node 22, stdlib only) writes one original office-life joke in a single sentence to `/output/entry.txt`:
 
-> The office printer only jams on documents that matter, so I've started printing my resignation letter every morning just to test it.
+> My manager calls it an open-door policy, but the door is only ever open when he's out of the office.
 
-The setup is a universal office truth — the printer only jams when it matters — and the turn is the narrator fighting back with a daily resignation letter as a test. A length guard in the program fails loudly instead of shipping an entry outside the 1–199 character cap.
+The open-door policy is a familiar management phrase, and the turn is that the door is only ever open when the manager is out — the policy exists exactly when it cannot be used. A length guard in the program fails loudly instead of shipping an entry outside the 1–199 character cap.
 
 ## Run
 
